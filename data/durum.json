@@ -1086,6 +1086,13 @@
         "durum": "hata_kalici",
         "mesaj": "HaberHatasi: Model JSON döndürmedi: '{\"atla\": false, \"ajans_no\": 8, \"konum\": \"KONYA\", \"kategori\": \"KONYASPOR\", \"baslik\": \"Konyaspor\\'umuz Alanya\\'dan 3 puanla döndü: 2-1\", \"etiketler\": [\"Süper Lig 13. hafta\", \"Alanyaspor 1-2 Konyaspor\"], \"'",
         "medya": []
+      },
+      "19:30-haber-genel": {
+        "hata_sayisi": 1,
+        "guncelleme": "2026-11-28T20:05:38+03:00",
+        "durum": "hata",
+        "mesaj": "InstagramHatasi: Graph API hatası (HTTP 401, kod 190/None): Error validating application. Application has been deleted.",
+        "medya": []
       }
     }
   },
