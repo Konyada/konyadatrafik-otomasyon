@@ -1052,6 +1052,13 @@
         "durum": "hata",
         "mesaj": "HaberHatasi: Model JSON döndürmedi: '{\"atla\": false, \"ajans_no\": 5, \"konum\": \"KONYA\", \"kategori\": \"GÜNDEM\", \"baslik\": \"Ukrayna\\'nın kültür mirası Konya\\'da sergileniyor\", \"etiketler\": [\"Alışveriş merkezinde\"], \"metin\": \"Şehrimizde Ukrayna '",
         "medya": []
+      },
+      "11:30-haber-trafik": {
+        "hata_sayisi": 1,
+        "guncelleme": "2026-11-29T12:12:13+03:00",
+        "durum": "hata",
+        "mesaj": "InstagramHatasi: Graph API hatası (HTTP 401, kod 190/None): Error validating application. Application has been deleted.",
+        "medya": []
       }
     }
   },
