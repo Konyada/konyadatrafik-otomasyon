@@ -1,76 +1,5 @@
 {
   "gunler": {
-    "2026-11-18": {
-      "08:00-soz": {
-        "durum": "paylasildi",
-        "mesaj": "Günün sözü: Gülü seven dikenine katlanır.",
-        "medya": [
-          "ig:18133102096860084",
-          "fb:2250261055837478"
-        ],
-        "guncelleme": "2026-11-18T09:00:06+03:00"
-      },
-      "08:45-eczane": {
-        "durum": "paylasildi",
-        "mesaj": "12 nöbetçi eczane, tek story (5. Bölge Konya Eczacı Odası; telefon/adres: posta.com.tr; 0 telefonlu)",
-        "medya": [
-          "ig:18111139901248866",
-          "fb:4720244621549763"
-        ],
-        "guncelleme": "2026-11-18T10:12:45+03:00"
-      },
-      "09:30-haber-genel": {
-        "durum": "atlandi",
-        "mesaj": "Claude API bakiyesi yetersiz (Claude Console'dan kredi yükleyin); haber atlandı.",
-        "medya": [],
-        "guncelleme": "2026-11-18T10:13:01+03:00"
-      },
-      "11:30-haber-trafik": {
-        "durum": "atlandi",
-        "mesaj": "Claude API bakiyesi yetersiz (Claude Console'dan kredi yükleyin); haber atlandı.",
-        "medya": [],
-        "guncelleme": "2026-11-18T11:30:33+03:00"
-      },
-      "12:30-haber-selcuklu": {
-        "durum": "atlandi",
-        "mesaj": "Claude API bakiyesi yetersiz (Claude Console'dan kredi yükleyin); haber atlandı.",
-        "medya": [],
-        "guncelleme": "2026-11-18T12:33:29+03:00"
-      },
-      "13:30-haber-buyuksehir": {
-        "durum": "atlandi",
-        "mesaj": "Claude API bakiyesi yetersiz (Claude Console'dan kredi yükleyin); haber atlandı.",
-        "medya": [],
-        "guncelleme": "2026-11-18T13:32:15+03:00"
-      },
-      "15:30-haber-genel": {
-        "durum": "atlandi",
-        "mesaj": "Claude API bakiyesi yetersiz (Claude Console'dan kredi yükleyin); haber atlandı.",
-        "medya": [],
-        "guncelleme": "2026-11-18T16:48:37+03:00"
-      },
-      "17:30-haber-konyaspor": {
-        "durum": "atlandi",
-        "mesaj": "Claude API bakiyesi yetersiz (Claude Console'dan kredi yükleyin); haber atlandı.",
-        "medya": [],
-        "guncelleme": "2026-11-18T17:38:07+03:00"
-      },
-      "19:30-haber-genel": {
-        "durum": "atlandi",
-        "mesaj": "Claude API bakiyesi yetersiz (Claude Console'dan kredi yükleyin); haber atlandı.",
-        "medya": [],
-        "guncelleme": "2026-11-18T19:46:46+03:00"
-      },
-      "23:50-vefat": {
-        "durum": "paylasildi",
-        "mesaj": "18 Kasım 2026 Çarşamba: 20 vefat kaydı, tek story",
-        "medya": [
-          "ig:18118034582033446",
-          "fb:2072512963403423"
-        ],
-        "guncelleme": "2026-11-19T00:25:23+03:00"
-      }
-    },
     "2026-11-19": {
       "08:00-soz": {
         "durum": "paylasildi",
@@ -1094,32 +1023,17 @@
         "durum": "hata",
         "mesaj": "InstagramHatasi: Graph API hatası (HTTP 401, kod 190/None): Error validating application. Application has been deleted.",
         "medya": []
+      },
+      "23:50-vefat": {
+        "hata_sayisi": 1,
+        "guncelleme": "2026-12-03T00:19:54+03:00",
+        "durum": "hata",
+        "mesaj": "InstagramHatasi: Graph API hatası (HTTP 401, kod 190/None): Error validating application. Application has been deleted.",
+        "medya": []
       }
     }
   },
   "vefat": {
-    "2026-11-18": [
-      "c1b23cd5b8e71adc",
-      "608e94dd6732bc9b",
-      "7ccf2075b8ee80a0",
-      "22f41e6175f278ff",
-      "7a8abce09e75f793",
-      "22266db1ab0462e2",
-      "deffbc6f8e39096a",
-      "8fc5dd243aad8efa",
-      "a6852876747b3892",
-      "1fd68b385c6f17e2",
-      "62edb84611fdad6b",
-      "6be51072c860822d",
-      "e8a55b8c2ea3242b",
-      "5dd54f4b6e232419",
-      "51a472e8bd5b6b99",
-      "1a912829b618bb73",
-      "5bd9d0925a6126f9",
-      "df6221d4f3e266aa",
-      "d1e1fb74a1b2fd94",
-      "5934ebc5cab8b115"
-    ],
     "2026-11-19": [
       "119989c64c1e427a",
       "3a97da2c88472b95",
