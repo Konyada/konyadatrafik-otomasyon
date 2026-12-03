@@ -1045,6 +1045,13 @@
         "mesaj": "11 eczanenin telefonu henüz bulunamadı; 15 dakika sonra tekrar denenecek.",
         "medya": [],
         "guncelleme": "2026-12-03T09:19:44+03:00"
+      },
+      "11:30-haber-trafik": {
+        "hata_sayisi": 1,
+        "guncelleme": "2026-12-03T12:02:38+03:00",
+        "durum": "hata",
+        "mesaj": "InstagramHatasi: Graph API hatası (HTTP 401, kod 190/None): Error validating application. Application has been deleted.",
+        "medya": []
       }
     }
   },
