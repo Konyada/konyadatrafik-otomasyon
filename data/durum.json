@@ -1002,10 +1002,10 @@
         "medya": []
       },
       "23:50-vefat": {
-        "hata_sayisi": 2,
-        "guncelleme": "2026-12-05T00:52:08+03:00",
-        "durum": "hata",
-        "mesaj": "ConnectTimeout: HTTPSConnectionPool(host='mezarlik.konya.bel.tr', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='mezarlik.konya.bel.tr', port=443) at 0x770bf1146210>, 'Connection to mezarlik.konya.bel.tr timed out. (connect timeout=30)'))",
+        "hata_sayisi": 3,
+        "guncelleme": "2026-12-05T01:42:25+03:00",
+        "durum": "hata_kalici",
+        "mesaj": "ConnectTimeout: HTTPSConnectionPool(host='mezarlik.konya.bel.tr', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='mezarlik.konya.bel.tr', port=443) at 0x76905e00bcb0>, 'Connection to mezarlik.konya.bel.tr timed out. (connect timeout=30)'))",
         "medya": []
       }
     }
