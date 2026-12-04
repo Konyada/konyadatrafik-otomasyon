@@ -1,92 +1,5 @@
 {
   "gunler": {
-    "2026-11-20": {
-      "08:00-soz": {
-        "durum": "paylasildi",
-        "mesaj": "Günün sözü: Keskin sirke küpüne zarar.",
-        "medya": [
-          "ig:18136320400669897",
-          "fb:1849472336470182"
-        ],
-        "guncelleme": "2026-11-20T09:00:28+03:00"
-      },
-      "08:45-eczane": {
-        "durum": "paylasildi",
-        "mesaj": "12 nöbetçi eczane, tek story (5. Bölge Konya Eczacı Odası; telefon/adres: posta.com.tr; 0 telefonlu)",
-        "medya": [
-          "ig:18039965591659313",
-          "fb:3274626632748612"
-        ],
-        "guncelleme": "2026-11-20T10:13:00+03:00"
-      },
-      "09:30-haber-genel": {
-        "durum": "atlandi",
-        "mesaj": "Claude API bakiyesi yetersiz (Claude Console'dan kredi yükleyin); haber atlandı.",
-        "medya": [],
-        "guncelleme": "2026-11-20T10:13:14+03:00"
-      },
-      "11:30-haber-trafik": {
-        "durum": "atlandi",
-        "mesaj": "Claude API bakiyesi yetersiz (Claude Console'dan kredi yükleyin); haber atlandı.",
-        "medya": [],
-        "guncelleme": "2026-11-20T11:30:54+03:00"
-      },
-      "12:30-haber-selcuklu": {
-        "durum": "paylasildi",
-        "mesaj": "[BELEDİYE] Selçuklu'nun iklim çalışmaları COP31 sahnesinde anlatıldı — Konya Postası (web), fotoğrafsız — https://www.konyapostasi.com.tr/konya-haberleri/pekyatirmacidan-cop31de-selcuklu-vizyonu/786418",
-        "medya": [
-          "ig:18135619397504655",
-          "fb:4084242978538597"
-        ],
-        "guncelleme": "2026-11-20T12:32:50+03:00"
-      },
-      "13:30-haber-buyuksehir": {
-        "durum": "paylasildi",
-        "mesaj": "[BÜYÜKŞEHİR] Büyükşehir'den öğrencilere umre ödüllü siyer yarışması: Kayıtlar başladı — Konya Aktüel (web), fotoğrafsız — https://www.konyaaktuel.com.tr/haber/konya-da-baskan-altaydan-ogrencilere-umre-odullu-siyer-firsati-400497/",
-        "medya": [
-          "ig:18124722142908965",
-          "fb:1125581820387064"
-        ],
-        "guncelleme": "2026-11-20T13:31:13+03:00"
-      },
-      "15:30-haber-genel": {
-        "durum": "paylasildi",
-        "mesaj": "[KAZA] Karapınar-Konya yolunda iki tır çarpıştı, sürücü kabinde sıkıştı — İHA (abone ajans/resmi kurum), fotoğraf: Foto: İHA — https://www.iha.com.tr/konya-haberleri/konyada-iki-tir-carpisti-surucu-yerinden-kopan-kabinde-sikisti-519035198",
-        "medya": [
-          "ig:18118725205838649",
-          "fb:2890977791303030"
-        ],
-        "guncelleme": "2026-11-20T16:47:59+03:00"
-      },
-      "17:30-haber-konyaspor": {
-        "durum": "paylasildi",
-        "mesaj": "[KONYASPOR] Konyaspor'umuzdan Beşiktaş maçı öncesi 'çıkış' mesajı — Fotomaç (web), fotoğrafsız — https://www.fotomac.com.tr/konyaspor/2026/11/20/firsat-macimiz",
-        "medya": [
-          "ig:17919969879496363",
-          "fb:1848105099665188"
-        ],
-        "guncelleme": "2026-11-20T17:39:00+03:00"
-      },
-      "19:30-haber-genel": {
-        "hata_sayisi": 1,
-        "guncelleme": "2026-11-20T20:42:15+03:00",
-        "durum": "paylasildi",
-        "mesaj": "[TRAFİK] Kışa hazırlık: Dört mevsim lastik, kış lastiğinin yerini tutmuyor — İHA (abone ajans/resmi kurum), fotoğraf: Foto: İHA — https://www.iha.com.tr/konya-haberleri/ne-yaz-ne-kis-lastik-dort-mevsim-olsun-diyenlere-uyari-518998520",
-        "medya": [
-          "ig:18031379468919839",
-          "fb:1132744792836111"
-        ]
-      },
-      "23:50-vefat": {
-        "durum": "paylasildi",
-        "mesaj": "20 Kasım 2026 Cuma: 20 vefat kaydı, tek story",
-        "medya": [
-          "ig:18135412639762252",
-          "fb:1894478135258978"
-        ],
-        "guncelleme": "2026-11-21T00:21:38+03:00"
-      }
-    },
     "2026-11-21": {
       "08:00-soz": {
         "durum": "paylasildi",
@@ -1089,37 +1002,15 @@
         "medya": []
       },
       "23:50-vefat": {
-        "hata_sayisi": 1,
-        "guncelleme": "2026-12-04T23:52:24+03:00",
+        "hata_sayisi": 2,
+        "guncelleme": "2026-12-05T00:52:08+03:00",
         "durum": "hata",
-        "mesaj": "InstagramHatasi: Graph API hatası (HTTP 401, kod 190/None): Error validating application. Application has been deleted.",
+        "mesaj": "ConnectTimeout: HTTPSConnectionPool(host='mezarlik.konya.bel.tr', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='mezarlik.konya.bel.tr', port=443) at 0x770bf1146210>, 'Connection to mezarlik.konya.bel.tr timed out. (connect timeout=30)'))",
         "medya": []
       }
     }
   },
   "vefat": {
-    "2026-11-20": [
-      "feb90d0e0ec7a469",
-      "abe3a34c761255d9",
-      "07e58201f616e9bf",
-      "a011def3a026839c",
-      "316605021408c540",
-      "ac678df5c5a1e47b",
-      "b0c6ad8162cba669",
-      "d8bccdecb63c940a",
-      "117c4c8f6ac5bab5",
-      "5af1c6416f5f411c",
-      "289eee70060686d2",
-      "fff5cd0f603235d7",
-      "b6b44896cc8fb1d7",
-      "ffb99753957dd6af",
-      "29287209cdc9f98d",
-      "351150f2e4a4ab1b",
-      "d9fd6b30b17de504",
-      "b6dd0ddbdd18f0fc",
-      "95a518594b7a0287",
-      "bf288abbb478ecee"
-    ],
     "2026-11-21": [
       "7f847b4ee6fc4850",
       "4b56160d0e2461b2",
@@ -1142,36 +1033,6 @@
     ]
   },
   "haberler": [
-    {
-      "tarih": "2026-11-20",
-      "baslik": "Selçuklu'nun iklim çalışmaları COP31 sahnesinde anlatıldı",
-      "url": "https://www.konyapostasi.com.tr/konya-haberleri/pekyatirmacidan-cop31de-selcuklu-vizyonu/786418",
-      "kategori": "BELEDİYE"
-    },
-    {
-      "tarih": "2026-11-20",
-      "baslik": "Büyükşehir'den öğrencilere umre ödüllü siyer yarışması: Kayıtlar başladı",
-      "url": "https://www.konyaaktuel.com.tr/haber/konya-da-baskan-altaydan-ogrencilere-umre-odullu-siyer-firsati-400497/",
-      "kategori": "BÜYÜKŞEHİR"
-    },
-    {
-      "tarih": "2026-11-20",
-      "baslik": "Karapınar-Konya yolunda iki tır çarpıştı, sürücü kabinde sıkıştı",
-      "url": "https://www.iha.com.tr/konya-haberleri/konyada-iki-tir-carpisti-surucu-yerinden-kopan-kabinde-sikisti-519035198",
-      "kategori": "KAZA"
-    },
-    {
-      "tarih": "2026-11-20",
-      "baslik": "Konyaspor'umuzdan Beşiktaş maçı öncesi 'çıkış' mesajı",
-      "url": "https://www.fotomac.com.tr/konyaspor/2026/11/20/firsat-macimiz",
-      "kategori": "KONYASPOR"
-    },
-    {
-      "tarih": "2026-11-20",
-      "baslik": "Kışa hazırlık: Dört mevsim lastik, kış lastiğinin yerini tutmuyor",
-      "url": "https://www.iha.com.tr/konya-haberleri/ne-yaz-ne-kis-lastik-dort-mevsim-olsun-diyenlere-uyari-518998520",
-      "kategori": "TRAFİK"
-    },
     {
       "tarih": "2026-11-21",
       "baslik": "Antalya Çevre Yolu Caddesi'nde 23-24 Kasım'da yol daralacak",
