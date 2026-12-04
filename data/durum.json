@@ -1075,8 +1075,8 @@
         "medya": []
       },
       "17:30-haber-konyaspor": {
-        "hata_sayisi": 1,
-        "guncelleme": "2026-12-04T17:52:51+03:00",
+        "hata_sayisi": 2,
+        "guncelleme": "2026-12-04T18:48:38+03:00",
         "durum": "hata",
         "mesaj": "InstagramHatasi: Graph API hatası (HTTP 401, kod 190/None): Error validating application. Application has been deleted.",
         "medya": []
