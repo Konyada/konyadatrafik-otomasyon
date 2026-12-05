@@ -1,92 +1,5 @@
 {
   "gunler": {
-    "2026-11-21": {
-      "08:00-soz": {
-        "durum": "paylasildi",
-        "mesaj": "Günün sözü: Lafla peynir gemisi yürümez.",
-        "medya": [
-          "ig:18353460157285502",
-          "fb:1133619515940415"
-        ],
-        "guncelleme": "2026-11-21T08:55:04+03:00"
-      },
-      "08:45-eczane": {
-        "durum": "paylasildi",
-        "mesaj": "12 nöbetçi eczane, tek story (5. Bölge Konya Eczacı Odası; telefon/adres: posta.com.tr; 1 telefonlu)",
-        "medya": [
-          "ig:18120143903100492",
-          "fb:1090441747361911"
-        ],
-        "guncelleme": "2026-11-21T10:04:10+03:00"
-      },
-      "09:30-haber-genel": {
-        "hata_sayisi": 2,
-        "guncelleme": "2026-11-21T11:12:39+03:00",
-        "durum": "hata",
-        "mesaj": "HaberHatasi: Model JSON döndürmedi: ''",
-        "medya": []
-      },
-      "11:30-haber-trafik": {
-        "durum": "paylasildi",
-        "mesaj": "[TRAFİK] Antalya Çevre Yolu Caddesi'nde 23-24 Kasım'da yol daralacak — Anadolu'da Bugün (web), fotoğrafsız — https://www.anadoludabugun.com.tr/konya-haberleri/konyada-bu-yolu-kullanacaklar-dikkat-23-kasimda-basliyor/423487",
-        "medya": [
-          "ig:18008586413793792",
-          "fb:30685537674380213"
-        ],
-        "guncelleme": "2026-11-21T12:03:09+03:00"
-      },
-      "12:30-haber-selcuklu": {
-        "durum": "paylasildi",
-        "mesaj": "[BELEDİYE] Selçuklu'da yüzme yarışları sona erdi: Minik yüzücüler havuzda yarıştı — Selçuklu Belediyesi (abone ajans/resmi kurum), fotoğraf: Foto: Selçuklu Belediyesi — https://www.selcuklu.bel.tr/p/haber/4424/selcuklu-belediyesi-yuzme-yarislari-sona-erdi/",
-        "medya": [
-          "ig:17901302700394932",
-          "fb:1461366876191750"
-        ],
-        "guncelleme": "2026-11-21T12:47:47+03:00"
-      },
-      "13:30-haber-buyuksehir": {
-        "durum": "atlandi",
-        "mesaj": "Uygun ve yeni bir haber bulunamadı.",
-        "medya": [],
-        "guncelleme": "2026-11-21T13:31:53+03:00"
-      },
-      "15:30-haber-genel": {
-        "durum": "paylasildi",
-        "mesaj": "[KAZA] Beyşehir-Antalya yolunda zincirleme kaza: 10 yaralı — İHA (abone ajans/resmi kurum), fotoğraf: Foto: İHA — https://www.iha.com.tr/konya-haberleri/beysehirde-zincirleme-kazada-10-kisi-yaralandi-519559455",
-        "medya": [
-          "ig:18114685493231792",
-          "fb:1536315308563392"
-        ],
-        "guncelleme": "2026-11-21T15:52:16+03:00"
-      },
-      "17:30-haber-konyaspor": {
-        "durum": "paylasildi",
-        "mesaj": "[KONYASPOR] Konyaspor'umuz yarın Beşiktaş'ı ağırlıyor: 51. randevu — Ajansspor (web), fotoğrafsız — https://ajansspor.com/haber/besiktasin-konyaspor-maci-kamp-kadrosu-belli-oldu-739072",
-        "medya": [
-          "ig:17878731648586520",
-          "fb:1485300043500482"
-        ],
-        "guncelleme": "2026-11-21T17:34:22+03:00"
-      },
-      "19:30-haber-genel": {
-        "durum": "paylasildi",
-        "mesaj": "[SAĞLIK] Beyşehir'de gıda işletmelerine denetim: Hijyen kuralına uymayana ceza — İHA (abone ajans/resmi kurum), fotoğraf: Foto: İHA — https://www.iha.com.tr/konya-haberleri/beysehirde-gida-denetimleri-519554749",
-        "medya": [
-          "ig:17908121565351939",
-          "fb:1898832257813777"
-        ],
-        "guncelleme": "2026-11-21T19:46:18+03:00"
-      },
-      "23:50-vefat": {
-        "durum": "paylasildi",
-        "mesaj": "21 Kasım 2026 Cumartesi: 18 vefat kaydı, tek story",
-        "medya": [
-          "ig:17995748262061167",
-          "fb:40223674677276904"
-        ],
-        "guncelleme": "2026-11-22T00:15:33+03:00"
-      }
-    },
     "2026-11-22": {
       "08:00-soz": {
         "hata_sayisi": 2,
@@ -1071,63 +984,18 @@
         "durum": "hata_kalici",
         "mesaj": "InstagramHatasi: Graph API hatası (HTTP 401, kod 190/None): Error validating application. Application has been deleted.",
         "medya": []
+      },
+      "23:50-vefat": {
+        "hata_sayisi": 1,
+        "guncelleme": "2026-12-06T00:04:48+03:00",
+        "durum": "hata",
+        "mesaj": "InstagramHatasi: Graph API hatası (HTTP 401, kod 190/None): Error validating application. Application has been deleted.",
+        "medya": []
       }
     }
   },
-  "vefat": {
-    "2026-11-21": [
-      "7f847b4ee6fc4850",
-      "4b56160d0e2461b2",
-      "612d51525ab5fcbe",
-      "69e9070104ac3955",
-      "c6ad0125d4f0f31e",
-      "13e476abfd1f068c",
-      "1ec65745e485e697",
-      "349dc3c0cff24186",
-      "78850eb1fd84b845",
-      "c7de55038092c87e",
-      "a985f1f96c2aac13",
-      "9e781f919ed9d56b",
-      "93c1a56d4e394ff6",
-      "12377a2a88a95793",
-      "ad66c8c230910de0",
-      "3b82f372c5c6e55a",
-      "9cdc9c4f7e323939",
-      "9daab7f02805021e"
-    ]
-  },
-  "haberler": [
-    {
-      "tarih": "2026-11-21",
-      "baslik": "Antalya Çevre Yolu Caddesi'nde 23-24 Kasım'da yol daralacak",
-      "url": "https://www.anadoludabugun.com.tr/konya-haberleri/konyada-bu-yolu-kullanacaklar-dikkat-23-kasimda-basliyor/423487",
-      "kategori": "TRAFİK"
-    },
-    {
-      "tarih": "2026-11-21",
-      "baslik": "Selçuklu'da yüzme yarışları sona erdi: Minik yüzücüler havuzda yarıştı",
-      "url": "https://www.selcuklu.bel.tr/p/haber/4424/selcuklu-belediyesi-yuzme-yarislari-sona-erdi/",
-      "kategori": "BELEDİYE"
-    },
-    {
-      "tarih": "2026-11-21",
-      "baslik": "Beyşehir-Antalya yolunda zincirleme kaza: 10 yaralı",
-      "url": "https://www.iha.com.tr/konya-haberleri/beysehirde-zincirleme-kazada-10-kisi-yaralandi-519559455",
-      "kategori": "KAZA"
-    },
-    {
-      "tarih": "2026-11-21",
-      "baslik": "Konyaspor'umuz yarın Beşiktaş'ı ağırlıyor: 51. randevu",
-      "url": "https://ajansspor.com/haber/besiktasin-konyaspor-maci-kamp-kadrosu-belli-oldu-739072",
-      "kategori": "KONYASPOR"
-    },
-    {
-      "tarih": "2026-11-21",
-      "baslik": "Beyşehir'de gıda işletmelerine denetim: Hijyen kuralına uymayana ceza",
-      "url": "https://www.iha.com.tr/konya-haberleri/beysehirde-gida-denetimleri-519554749",
-      "kategori": "SAĞLIK"
-    }
-  ],
+  "vefat": {},
+  "haberler": [],
   "ayar": {
     "instagram_hesap_id": "17841404592475810"
   }
