@@ -1044,10 +1044,10 @@
         "medya": []
       },
       "17:30-haber-konyaspor": {
-        "hata_sayisi": 2,
-        "guncelleme": "2026-12-06T18:19:01+03:00",
-        "durum": "hata",
-        "mesaj": "HaberHatasi: Model JSON döndürmedi: '{\"atla\": false, \"ajans_no\": 9, \"konum\": \"KONYA\", \"kategori\": \"KONYASPOR\", \"baslik\": \"Konyaspor\\'umuz Gaziantep FK\\'yi 2-0 mağlup etti\", \"etiketler\": [\"Konyaspor 2-0 kazandı\", \"Rakip 10 maçtır kazanamıyo'",
+        "hata_sayisi": 3,
+        "guncelleme": "2026-12-06T19:06:17+03:00",
+        "durum": "hata_kalici",
+        "mesaj": "InstagramHatasi: Graph API hatası (HTTP 401, kod 190/None): Error validating application. Application has been deleted.",
         "medya": []
       }
     }
