@@ -986,10 +986,10 @@
         "medya": []
       },
       "23:50-vefat": {
-        "hata_sayisi": 2,
-        "guncelleme": "2026-12-07T00:51:36+03:00",
-        "durum": "hata",
-        "mesaj": "InstagramHatasi: Graph API hatası (HTTP 401, kod 190/None): Error validating application. Application has been deleted.",
+        "hata_sayisi": 3,
+        "guncelleme": "2026-12-07T01:31:57+03:00",
+        "durum": "hata_kalici",
+        "mesaj": "ConnectTimeout: HTTPSConnectionPool(host='mezarlik.konya.bel.tr', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='mezarlik.konya.bel.tr', port=443) at 0x7a444c626120>, 'Connection to mezarlik.konya.bel.tr timed out. (connect timeout=30)'))",
         "medya": []
       }
     }
