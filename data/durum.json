@@ -1051,10 +1051,10 @@
         "medya": []
       },
       "19:30-haber-genel": {
-        "hata_sayisi": 1,
-        "guncelleme": "2026-12-06T19:51:24+03:00",
+        "hata_sayisi": 2,
+        "guncelleme": "2026-12-06T20:31:20+03:00",
         "durum": "hata",
-        "mesaj": "HaberHatasi: Model JSON döndürmedi: '{\"atla\": false, \"ajans_no\": 5, \"konum\": \"KONYA\", \"kategori\": \"BÜYÜKŞEHİR\", \"baslik\": \"Şeb-i Arus öncesi şehir merkezinde zabıta denetimleri arttı\", \"etiketler\": [\"Fiyat denetimi yapıldı\", \"Vuslat: 7-1'",
+        "mesaj": "InstagramHatasi: Graph API hatası (HTTP 401, kod 190/None): Error validating application. Application has been deleted.",
         "medya": []
       }
     }
