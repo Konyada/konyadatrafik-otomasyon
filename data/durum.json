@@ -1037,10 +1037,17 @@
         "medya": []
       },
       "15:30-haber-genel": {
-        "hata_sayisi": 1,
-        "guncelleme": "2026-12-06T16:39:19+03:00",
+        "hata_sayisi": 2,
+        "guncelleme": "2026-12-06T17:31:13+03:00",
         "durum": "hata",
         "mesaj": "InstagramHatasi: Graph API hatası (HTTP 401, kod 190/None): Error validating application. Application has been deleted.",
+        "medya": []
+      },
+      "17:30-haber-konyaspor": {
+        "hata_sayisi": 1,
+        "guncelleme": "2026-12-06T17:31:36+03:00",
+        "durum": "hata",
+        "mesaj": "HaberHatasi: Model JSON döndürmedi: '{\"atla\": false, \"ajans_no\": 7, \"konum\": \"KONYA\", \"kategori\": \"KONYASPOR\", \"baslik\": \"Konyaspor\\'umuz Gaziantep FK\\'yı 2-0 mağlup etti\", \"etiketler\": [\"Skor: 2-0\", \"Süper Lig 14. hafta\"], \"metin\": \"Trend'",
         "medya": []
       }
     }
