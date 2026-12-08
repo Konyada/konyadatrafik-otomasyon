@@ -995,17 +995,25 @@
     },
     "2026-12-08": {
       "08:00-soz": {
-        "hata_sayisi": 2,
-        "guncelleme": "2026-12-08T09:04:09+03:00",
-        "durum": "hata",
+        "hata_sayisi": 3,
+        "guncelleme": "2026-12-08T10:19:48+03:00",
+        "durum": "hata_kalici",
         "mesaj": "InstagramHatasi: Graph API hatası (HTTP 401, kod 190/None): Error validating application. Application has been deleted.",
         "medya": []
       },
       "08:45-eczane": {
-        "durum": "tekrar",
-        "mesaj": "12 eczanenin telefonu henüz bulunamadı; 15 dakika sonra tekrar denenecek.",
+        "durum": "hata",
+        "mesaj": "InstagramHatasi: Graph API hatası (HTTP 401, kod 190/None): Error validating application. Application has been deleted.",
         "medya": [],
-        "guncelleme": "2026-12-08T09:04:11+03:00"
+        "guncelleme": "2026-12-08T10:19:52+03:00",
+        "hata_sayisi": 1
+      },
+      "09:30-haber-genel": {
+        "hata_sayisi": 1,
+        "guncelleme": "2026-12-08T10:20:21+03:00",
+        "durum": "hata",
+        "mesaj": "InstagramHatasi: Graph API hatası (HTTP 401, kod 190/None): Error validating application. Application has been deleted.",
+        "medya": []
       }
     }
   },
