@@ -322,6 +322,21 @@
         "mesaj": "InstagramHatasi: Graph API hatası (HTTP 401, kod 190/None): Error validating application. Application has been deleted.",
         "medya": []
       }
+    },
+    "2026-12-23": {
+      "12:30-haber-selcuklu": {
+        "hata_sayisi": 1,
+        "guncelleme": "2026-12-23T14:21:40+03:00",
+        "durum": "hata",
+        "mesaj": "InstagramHatasi: Graph API hatası (HTTP 401, kod 190/None): Error validating application. Application has been deleted.",
+        "medya": []
+      },
+      "13:30-haber-buyuksehir": {
+        "durum": "atlandi",
+        "mesaj": "Uygun ve yeni bir haber bulunamadı.",
+        "medya": [],
+        "guncelleme": "2026-12-23T14:21:56+03:00"
+      }
     }
   },
   "vefat": {},
