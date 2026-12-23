@@ -336,6 +336,13 @@
         "mesaj": "Uygun ve yeni bir haber bulunamadı.",
         "medya": [],
         "guncelleme": "2026-12-23T14:21:56+03:00"
+      },
+      "19:30-haber-genel": {
+        "hata_sayisi": 1,
+        "guncelleme": "2026-12-23T20:58:53+03:00",
+        "durum": "hata",
+        "mesaj": "HaberHatasi: Model JSON döndürmedi: '{\"atla\": false, \"ajans_no\": 2, \"konum\": \"KONYA\", \"kategori\": \"GÜNDEM\", \"baslik\": \"Çöken apartman için uzmandan çarpıcı değerlendirme: Beton sınıfı C4\", \"etiketler\": [\"3 kişi hayatını kaybetti\", \"Rapor'",
+        "medya": []
       }
     }
   },
