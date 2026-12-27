@@ -358,6 +358,13 @@
         "durum": "hata",
         "mesaj": "HaberHatasi: Model JSON döndürmedi: '{\"atla\": false, \"ajans_no\": 1, \"konum\": \"KONYA\", \"kategori\": \"BÜYÜKŞEHİR\", \"baslik\": \"Asgari ücret sonrası marketlerde fiyat denetimi sıklaştı\", \"etiketler\": [\"Kasa-raf fiyatı kontrolü\", \"Fahiş fiyat '",
         "medya": []
+      },
+      "19:30-haber-genel": {
+        "hata_sayisi": 1,
+        "guncelleme": "2026-12-27T20:20:36+03:00",
+        "durum": "hata",
+        "mesaj": "InstagramHatasi: Graph API hatası (HTTP 401, kod 190/None): Error validating application. Application has been deleted.",
+        "medya": []
       }
     }
   },
